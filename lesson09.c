@@ -42,8 +42,10 @@ int main(){
 	}
 	
 	printf("Gia tri tong: %.2f\n", sum);
-	printf("Gia tri trun binh: %.2f\n", sum/6);
-	
+	printf("Gia tri trung binh: %.2f\n", sum/6);
 
 	return 0;
 }
+
+
+
